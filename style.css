@@ -20,8 +20,7 @@ body {
 .hero-content,
 .info,
 .quote > div,
-.cta,
-.footer {
+.cta {
     max-width: 1000px;
     width: 100%;
     margin: auto;
@@ -176,3 +175,11 @@ h2 {
     border: 2px solid #e5e7eb;
 }
 
+.footer {
+    background-color: #1f2937;
+    color: #e5e7eb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 0px;
+}
